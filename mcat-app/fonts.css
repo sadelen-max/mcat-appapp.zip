@@ -38,3 +38,21 @@
 @font-face{font-family:'OpenDyslexic';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/opendyslexic-greek-700-normal.woff2) format('woff2');}
 @font-face{font-family:'OpenDyslexic';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/opendyslexic-latin-700-italic.woff2) format('woff2');}
 @font-face{font-family:'OpenDyslexic';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/opendyslexic-greek-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Patrick Hand';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/patrick-hand-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Patrick Hand';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/patrick-hand-latin-ext-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Kalam';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/kalam-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Kalam';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/kalam-latin-ext-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Kalam';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/kalam-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Kalam';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/kalam-latin-ext-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/shantell-sans-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/shantell-sans-latin-ext-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/shantell-sans-latin-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/shantell-sans-latin-ext-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/shantell-sans-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/shantell-sans-latin-ext-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/shantell-sans-latin-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Shantell Sans';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/shantell-sans-latin-ext-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Caveat';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/caveat-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Caveat';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/caveat-latin-ext-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Caveat';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/caveat-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Caveat';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/caveat-latin-ext-700-normal.woff2) format('woff2');}

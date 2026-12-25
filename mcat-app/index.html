@@ -22,6 +22,13 @@
 :root[data-skin=sepia]{--bg:#f6ecd6;--panel:#ecdfc3;--ink:#33281a;--soft:#6a5943;--line:#d3c19c;--mark:#f3cf62}
 :root[data-skin=matcha]{--bg:#eef3e2;--panel:#dfe8cb;--ink:#22301b;--soft:#4e5f42;--line:#bccaa1;--mark:#ffc9d2}
 :root[data-skin=berry]{--bg:#fdf0f1;--panel:#f8dfe2;--ink:#3a1c23;--soft:#7a4a54;--line:#e8bcc3;--mark:#ffd66e}
+:root[data-skin=smatcha]{--bg:#ece3d2;--panel:#f4c7d0;--ink:#2f3a2b;--soft:#55593f;--line:#9faa74;--mark:#f3b3c0;--gc:#38610c;--oc:#2f5c1c;--bs:#a01a30;--pm:#8f4100;--bc:#07568f;--red:#a81226;--blu:#08558f;--grn:#35631c;--org:#8f4100;--gold:#6b4f00;--pnk:#94266d}
+:root[data-skin=lav]{--bg:#f3effb;--panel:#e5dcf5;--ink:#2a2240;--soft:#5c5178;--line:#cbbde6;--mark:#ffe08a;--gc:#3c6b0b;--pm:#944300;--bc:#07568f;--grn:#35631c;--org:#944300;--gold:#6b4f00}
+:root[data-skin=sky]{--bg:#edf5fb;--panel:#d9e9f5;--ink:#172a3a;--soft:#4a6072;--line:#b5cfe2;--mark:#ffe08a;--gc:#3c6b0b;--pm:#944300;--bc:#07568f;--grn:#35631c;--org:#944300;--gold:#6b4f00}
+:root[data-skin=note]{--bg:#fffdf6;--panel:#f4f1e4;--ink:#1d2a4a;--soft:#58607a;--line:#c9d6e8;--mark:#ffe26b;--gc:#3c6b0b;--pm:#944300;--bc:#07568f;--grn:#35631c;--org:#944300;--gold:#6b4f00}
+:root[data-skin=graph]{--bg:#fbfcfa;--panel:#eef2ee;--ink:#1f2a2a;--soft:#556060;--line:#cadbd3;--mark:#ffd9a0;--gc:#3c6b0b;--pm:#944300;--bc:#07568f;--grn:#35631c;--org:#944300;--gold:#6b4f00}
+:root[data-skin=chalk]{--bg:#22372f;--panel:#2c463c;--ink:#f2f1e6;--soft:#bccabf;--line:#55705f;--mark:#6f6420;color-scheme:dark;--gc:#a5d86a;--oc:#8fc26f;--bio:#a9c2f7;--bc:#7cc4fa;--bs:#ff9a9a;--pm:#ffb066;--ap:#d5d8da;--red:#ff9a9a;--blu:#8accfb;--grn:#a5da86;--org:#ffb87d;--gold:#eccb5c;--pur:#d0adf6;--pnk:#f7a9da}
+:root[data-skin=navy]{--bg:#111a2e;--panel:#1b2743;--ink:#e4e9f4;--soft:#a6b2cb;--line:#36466a;--mark:#5d5310;color-scheme:dark;--gc:#a5d86a;--oc:#8fc26f;--bio:#a9c2f7;--bc:#7cc4fa;--bs:#ff9a9a;--pm:#ffb066;--ap:#d5d8da;--red:#ff9a9a;--blu:#8accfb;--grn:#a5da86;--org:#ffb87d;--gold:#eccb5c;--pur:#d0adf6;--pnk:#f7a9da}
 :root[data-skin=dark]{color-scheme:dark;--bg:#17191b;--panel:#222629;--ink:#e6e7e4;--soft:#a9afb0;--line:#3d4346;--mark:#6b5a00;
 --gc:#a5d86a;--oc:#8fc26f;--bio:#9dbaf5;--bc:#6dbdf5;--bs:#ff8d8d;--pm:#ffb066;--ap:#d5d8da;
 --red:#ff8f8f;--blu:#7cc4fa;--grn:#9bd47a;--org:#ffb070;--gold:#eccb5c;--pur:#cda6f5;--pnk:#f7a3d8}
@@ -158,6 +165,11 @@ figcaption{font-size:.9em;color:var(--soft);margin-top:6px;max-width:60ch}
 figure details{font-size:.88em;color:var(--soft)}figure summary{cursor:pointer;padding:6px 0}figure details p{margin:0 0 6px}
 .note{background:var(--panel);border:1px dashed var(--soft);padding:10px 14px;margin:14px 0;border-radius:4px;font-size:.94em}.note span{color:var(--soft)}
 .nonotes .note{display:none}
+.fx{text-decoration:underline dotted 2px var(--grn);text-underline-offset:.2em}
+.hand :is(body>header,#toc,#tab,.btn,#set){font-family:Carlito,Calibri,"Segoe UI",sans-serif}#ffs{font-family:var(--ff)}th :is(.fx,.fxt){color:inherit;border-color:currentColor;text-decoration-color:currentColor}
+.fxt{display:inline-block;margin-inline-start:.4em;padding:0 .4em;border:1px solid var(--grn);border-radius:3px;color:var(--grn);font-size:.68em;line-height:1.45;letter-spacing:0;vertical-align:.12em;white-space:nowrap}
+[data-skin=note] #main{background:linear-gradient(#c9d6e88c 1px,transparent 1px) 0 0/100% calc(var(--fs)*var(--lh))}
+[data-skin=graph] #main{background:linear-gradient(#cadbd380 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#cadbd380 1px,transparent 1px) 0 0/24px 24px}
 .quiz dd{position:relative;cursor:pointer}.quiz dd:not(.show)>*{visibility:hidden}.quiz dd:not(.show)::after{content:"Tap to reveal";position:absolute;inset:0;background:var(--panel);color:var(--soft);display:grid;place-items:center start;padding-inline:12px;border-radius:4px;font-size:.85em}
 .rel{margin-top:36px;padding:14px 0;border-top:1px solid var(--line)}.rel a{display:inline-block;margin-inline-end:18px;padding-block:6px}
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;letter-spacing:0}.pn a{align-items:flex-start;flex-direction:column;gap:2px;padding:12px 14px;line-height:1.25}.pn a:last-child{text-align:end;align-items:flex-end}.pn small{color:var(--soft)}
@@ -183,7 +195,7 @@ dialog{border:1px solid var(--line);background:var(--bg);color:var(--ink);letter
 #box{width:100vw;height:100dvh;max-width:none;max-height:none;border:0}
 #box[open]{display:flex;flex-direction:column}.bar{display:flex;gap:8px;padding:8px 12px;border-bottom:1px solid var(--line);align-items:center}.bar .btn{flex:none}.bar p{flex:1;margin:0;font-size:16px;line-height:1.25;max-height:2.5em;overflow:hidden}
 .pan{flex:1;overflow:auto;background:#fff;touch-action:pan-x pan-y pinch-zoom}.pan img{display:block;margin:auto;max-width:none}
-#ruler{position:fixed;inset-inline:0;height:calc(var(--fs)*var(--lh)*1.5);background:var(--mark);opacity:.32;pointer-events:none;z-index:15;mix-blend-mode:multiply;transform:translateY(-50%)}[data-skin=dark] #ruler,[data-skin=night] #ruler,[data-skin=contrast] #ruler{mix-blend-mode:screen;background:#665}
+#ruler{position:fixed;inset-inline:0;height:calc(var(--fs)*var(--lh)*1.5);background:var(--mark);opacity:.32;pointer-events:none;z-index:15;mix-blend-mode:multiply;transform:translateY(-50%)}[data-skin=dark] #ruler,[data-skin=night] #ruler,[data-skin=contrast] #ruler,[data-skin=chalk] #ruler,[data-skin=navy] #ruler{mix-blend-mode:screen;background:#665}
 </style>
 <main id="main" tabindex="-1">
 <div class="cover"><div><h1>MCAT Review Sheets</h1><p id="load" role="status">Opening the book…</p></div></div>
@@ -204,25 +216,26 @@ const col=id=>'var(--'+id.match(/^(gc|oc|bio|bc|bs|pm|ap)/)[0]+')';
 /* ---------- settings ---------- */
 const DEF={lay:'auto',skin:'auto',ff:'c',fs:18,lh:1.55,ls:0,w:820,color:true,uline:false,dim:true,ruler:false,calm:false,notes:true,quiz:false};
 let S={...DEF,...load('set',{})};
-const FF={c:['Carlito','Carlito,Calibri,"Segoe UI",sans-serif'],a:['Atkinson Hyperlegible','"Atkinson Hyperlegible",Verdana,sans-serif'],l:['Literata (serif)','Literata,Georgia,serif'],d:['OpenDyslexic','OpenDyslexic,"Comic Sans MS",sans-serif']};
-const SKIN=[['auto','Auto','linear-gradient(120deg,#e9ebe8 74%,#17191b 74%)','#1c1f22'],['light','White','#fff','#1c1f22'],['sepia','Sepia','#f6ecd6','#33281a'],['matcha','Matcha','#eef3e2','#22301b'],['berry','Strawberry','#fdf0f1','#3a1c23'],['dark','Dark','#17191b','#e6e7e4'],['night','Night','#000','#c9c5bd'],['contrast','High contrast','#000','#ffe600']];
+const FF={c:['Carlito','Carlito,Calibri,"Segoe UI",sans-serif'],a:['Atkinson Hyperlegible','"Atkinson Hyperlegible",Verdana,sans-serif'],l:['Literata (serif)','Literata,Georgia,serif'],d:['OpenDyslexic','OpenDyslexic,"Comic Sans MS",sans-serif'],
+ p:['Neat print','"Patrick Hand",Carlito,"Comic Sans MS",sans-serif',1.08],k:['Pen notes','Kalam,Carlito,"Comic Sans MS",sans-serif'],s:['Marker','"Shantell Sans",Carlito,"Comic Sans MS",sans-serif'],v:['Cursive','Caveat,Carlito,"Snell Roundhand",cursive',1.28]},HW='pksv';
+const SKIN=[['auto','Auto','linear-gradient(120deg,#e9ebe8 74%,#17191b 74%)','#1c1f22'],['light','White','#fff','#1c1f22'],['sepia','Sepia','#f6ecd6','#33281a'],['matcha','Matcha','#eef3e2','#22301b'],['berry','Strawberry','#fdf0f1','#3a1c23'],['dark','Dark','#17191b','#e6e7e4'],['night','Night','#000','#c9c5bd'],['contrast','High contrast','#000','#ffe600'],['smatcha','Strawberry matcha','linear-gradient(120deg,#ece3d2 62%,#f4c7d0 62% 82%,#9faa74 82%)','#2f3a2b'],['lav','Lavender','#f3effb','#2a2240'],['sky','Sky','#edf5fb','#172a3a'],['note','Notebook','repeating-linear-gradient(#fffdf6 0 10px,#c9d6e8 10px 11px)','#1d2a4a'],['graph','Graph paper','linear-gradient(#cadbd3 1px,transparent 1px) 0 0/11px 11px,linear-gradient(90deg,#cadbd3 1px,transparent 1px) 0 0/11px 11px,#fbfcfa','#1f2a2a'],['chalk','Chalkboard','#22372f','#f2f1e6'],['navy','Midnight','#111a2e','#e4e9f4']];
 const LAY={auto:['Auto','Fits this screen'],iphone:['iPhone','Stacked, buttons at the bottom',17,560],ipad:['iPad','Bigger touch targets, centered diagrams',19,820],mac:['Mac','Contents always open, wide page',18,1040]};
 const lay=()=>{const w=innerWidth,t=matchMedia('(pointer:coarse)').matches;let l=S.lay==='auto'?(w<640?'iphone':t||w<1000?'ipad':'mac'):S.lay;return w<560?'iphone':l};
 const wide=()=>{const l=lay();return l==='mac'&&innerWidth>=760||l==='ipad'&&innerWidth>=1000};
 const mq=matchMedia('(prefers-color-scheme:dark)');
 function apply(){
  const k=S.skin!=='auto'?S.skin:(R.dataset.theme||(mq.matches?'dark':'light'));
- R.dataset.skin=k;R.dataset.lay=lay();const st=R.style;st.setProperty('--fs',S.fs+'px');st.setProperty('--lh',S.lh);st.setProperty('--ls',S.ls+'em');st.setProperty('--w',S.w+'px');st.setProperty('--ff',FF[S.ff][1]);
- const c=(n,v)=>R.classList.toggle(n,!!v);c('plain',!S.color);c('uline',S.uline);c('dimfig',S.dim&&/dark|night|contrast/.test(k));c('calm',S.calm);c('nonotes',!S.notes);c('quiz',S.quiz);
+ R.dataset.skin=k;R.dataset.lay=lay();const st=R.style;if(!FF[S.ff])S.ff='c';st.setProperty('--fs',S.fs*(FF[S.ff][2]||1)+'px');st.setProperty('--lh',S.lh);st.setProperty('--ls',S.ls+'em');st.setProperty('--w',S.w+'px');st.setProperty('--ff',FF[S.ff][1]);
+ const c=(n,v)=>R.classList.toggle(n,!!v);c('hand',HW.includes(S.ff));c('plain',!S.color);c('uline',S.uline);c('dimfig',S.dim&&/dark|night|contrast|chalk|navy/.test(k));c('calm',S.calm);c('nonotes',!S.notes);c('quiz',S.quiz);
  $('#ruler').hidden=!S.ruler;
 
  save('set',S)}
 mq.addEventListener('change',apply);const mo=new MutationObserver(apply);mo.observe(R,{attributes:true,attributeFilter:['data-theme']});
 const RG=[['fs','Text size',14,30,1,v=>v+' px'],['lh','Line spacing',1.2,2.2,.05,v=>(+v).toFixed(2)],['ls','Letter spacing',0,.12,.01,v=>(+v).toFixed(2)],['w','Page width',560,1200,20,v=>v+' px']];
-const CK=[['color','Color highlights','The red, blue and green text from the sheets'],['uline','Underline highlighted text','So color is never the only cue'],['dim','Dim diagrams in dark themes',''],['ruler','Reading ruler','A band that follows your pointer or finger'],['calm','Reduce motion',''],['notes','Show “Check this” notes','15 likely misprints, flagged where they appear'],['quiz','Cover definitions','Self-test: tap a covered definition to reveal it']];
+const CK=[['color','Color highlights','The red, blue and green text from the sheets'],['uline','Underline highlighted text','So color is never the only cue'],['dim','Dim diagrams in dark themes',''],['ruler','Reading ruler','A band that follows your pointer or finger'],['calm','Reduce motion',''],['notes','Show correction notes','What the sheet printed in the 15 places that were corrected'],['quiz','Cover definitions','Self-test: tap a covered definition to reveal it']];
 function drawSet(){
  $('#sbody').innerHTML=`<h3>Layout</h3><div class="lays">${Object.entries(LAY).map(([k,v])=>`<button data-lay-k="${k}" aria-pressed="${S.lay===k}"><b>${v[0]}</b><small>${v[1]}</small></button>`).join('')}</div><p class="tip">${S.lay!=='auto'&&lay()!==S.lay?'This window is too narrow for that layout, so the iPhone one is showing.':''}</p><h3>Theme</h3><div class="sw">${SKIN.map(([k,n,b,f])=>`<button data-skin-k="${k}" aria-pressed="${S.skin===k}" style="background:${b};color:${f}">${n}</button>`).join('')}</div>
- <h3><label for="ff">Font</label></h3><select id="ff" style="width:100%">${Object.entries(FF).map(([k,v])=>`<option value="${k}" ${S.ff===k?'selected':''}>${v[0]}</option>`).join('')}</select>
+ <h3><label for="ff">Font</label></h3><select id="ff" style="width:100%">${[['Print',k=>!HW.includes(k)],['Handwriting',k=>HW.includes(k)]].map(([g,f])=>`<optgroup label="${g}">${Object.entries(FF).filter(([k])=>f(k)).map(([k,v])=>`<option value="${k}" ${S.ff===k?'selected':''}>${v[0]}</option>`).join('')}</optgroup>`).join('')}</select><p id="ffs" style="font-size:var(--fs);line-height:1.3;margin:8px 0 0">Enzymes lower <i>activation energy</i>. ΔG = ΔH − TΔS</p>
  <h3>Text</h3>${RG.map(([k,n,a,b,s,f])=>`<div class="rng"><label for="r-${k}">${n}</label><output id="o-${k}">${f(S[k])}</output><input type="range" id="r-${k}" min="${a}" max="${b}" step="${s}" value="${S[k]}"></div>`).join('')}
  <h3>Reading aids</h3>${CK.map(([k,n,d])=>`<label class="chk"><input type="checkbox" id="c-${k}" ${S[k]?'checked':''}><span>${n}${d?`<small>${d}</small>`:''}</span></label>`).join('')}
  <p><button class="btn" id="reset">Reset settings</button></p>`}
@@ -250,7 +263,7 @@ function home(){
  main.innerHTML=`<div class="cover"><div><h1>MCAT Review Sheets</h1><p>All 89 sheets by MileDown (revised 2019) as a book you can search, resize and jump around in.</p>${l?`<a class="btn" href="#${last}">Continue: ${esc(chName(l))}</a>`:`<a class="btn" href="#gc1">Start with chapter 1</a>`}<a class="btn o" href="#glossary">Glossary, ${G.length.toLocaleString()} entries</a><a class="btn o" href="#apq">Equation sheet</a></div>
  <div class="shelf">${SUB.map(([n,p,c,h])=>`<a href="#shelf-${p}" style="--s:${c};--h:${h}"><span>${n}</span></a>`).join('')}</div></div>`+
  SUB.map(([n,p])=>{const L=B.filter(c=>c.s===n);return`<div class="subj" id="shelf-${p}" style="--c:var(--${p})"><div><h2>${n}</h2><p>${L.length} ${p==='ap'?'reference sheets':'chapters'}</p></div><ol>${L.map(c=>`<li><a href="#${c.id}"><b>${c.n}</b><span>${esc(c.t)}</span></a></li>`).join('')}</ol></div>`}).join('')+
- `<div class="foot"><p>Content by MileDown, revised 2019. Questions or comments on the sheets go to MileDown.MD@Gmail.com. Diagrams and wording are kept as printed; notes marked “Check this” were added.</p><p>Saved sections, settings and your place are kept on this device only. <span id="offs"></span></p></div>`}
+ `<div class="foot"><p>Content by MileDown, revised 2019. Questions or comments on the sheets go to MileDown.MD@Gmail.com. Diagrams and wording are kept as printed, except 15 misprints that are corrected in the text and marked. “Original page” shows each sheet as printed.</p><p>Saved sections, settings and your place are kept on this device only. <span id="offs"></span></p></div>`}
 const flag='<svg width="16" height="20" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 1h12v17l-6-5-6 5z"/></svg>';
 function chapter(c,sec){
  const i=B.indexOf(c),p=B[i-1],n=B[i+1];
@@ -335,11 +348,11 @@ async function start(d){
   gq=d?.gq||'';gs=d?.gs||'';toc('');go(location.hash.slice(1)||'home');offline();if(d?.q){$('#q').value=d.q;route.prev=route.h;route.v='search';search(d.q)}
  }catch(e){console.error(e);$('#load').textContent='The book did not load. Reload the page to try again.'}}
 /* offline copy */
-let offMsg='';const setOff=t=>{offMsg=t;const e=$('#offs');if(e)e.textContent=t};
+let offMsg='';const had=navigator.serviceWorker?.controller;navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(had){const b=$('#off');b.hidden=false;b.innerHTML='A new version is ready. <button class="btn" onclick="location.reload()">Update now</button>'}});const setOff=t=>{offMsg=t;const e=$('#offs');if(e)e.textContent=t};
 async function offline(){
  if(!('serviceWorker'in navigator)||!('caches'in self))return setOff('This address can’t store the book offline. Open it at its https address.');
- try{await navigator.serviceWorker.register('sw.js');const L=await(await fetch('files.json')).json(),c=await caches.open(L.cache),miss=[];
-  for(const f of L.files)if(!await c.match(f))miss.push(f);
+ try{await navigator.serviceWorker.register('sw.js');const L=await(await fetch('files.json')).json(),c=await caches.open(L.cache),miss=[],keep=new Set(L.keep);
+  for(const f of L.files)if(!await c.match(f)){const o=keep.has(f)&&await caches.match(f);o?await c.put(f,o):miss.push(f)}
   if(miss.length){const bar=$('#off');bar.hidden=false;let n=L.files.length-miss.length;const q=[...miss];
    const show=()=>bar.innerHTML=`Saving the book to this device… keep the app open.<progress max="${L.files.length}" value="${n}"></progress>`;show();
    await Promise.all([1,2,3,4].map(async()=>{while(q.length){const f=q.shift(),x=await fetch(f,{cache:'no-store'});if(!x.ok)throw f;await c.put(f,x);n++;show()}}));

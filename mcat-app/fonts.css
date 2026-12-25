@@ -1,0 +1,40 @@
+@font-face{font-family:'Carlito';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/carlito-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/carlito-latin-ext-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/carlito-greek-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/carlito-latin-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/carlito-latin-ext-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/carlito-greek-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/carlito-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/carlito-latin-ext-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/carlito-greek-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/carlito-latin-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/carlito-latin-ext-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Carlito';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/carlito-greek-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-ext-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-ext-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/literata-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/literata-latin-ext-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/literata-greek-400-normal.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/literata-latin-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/literata-latin-ext-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/literata-greek-400-italic.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/literata-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/literata-latin-ext-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/literata-greek-700-normal.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/literata-latin-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/literata-latin-ext-700-italic.woff2) format('woff2');}
+@font-face{font-family:'Literata';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/literata-greek-700-italic.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/opendyslexic-latin-400-normal.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/opendyslexic-greek-400-normal.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/opendyslexic-latin-400-italic.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/opendyslexic-greek-400-italic.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/opendyslexic-latin-700-normal.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:700;font-style:normal;font-display:swap;src:url(fonts/opendyslexic-greek-700-normal.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/opendyslexic-latin-700-italic.woff2) format('woff2');}
+@font-face{font-family:'OpenDyslexic';font-weight:700;font-style:italic;font-display:swap;src:url(fonts/opendyslexic-greek-700-italic.woff2) format('woff2');}
